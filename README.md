@@ -1,4 +1,4 @@
 1. [Todo list](https://ahmedrazaofficial.github.io/my-js-projects/todo-list/)
 2. [Color changer](https://ahmedrazaofficial.github.io/my-js-projects/color-changer)
 3. [Weather App](https://ahmedrazaofficial.github.io/my-js-projects/weather)
-4.[tic tac toe](https://ahmedrazaofficial.github.io/my-js-projects/tic-toc/)
+4. [Tic Tac Toe](https://ahmedrazaofficial.github.io/my-js-projects/tic-toc/)
